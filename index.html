@@ -15,6 +15,20 @@
       padding: 0;
       box-sizing: border-box;
     }
+    .imagenes-horizontal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 40px 7%;
+   }
+
+  .imagenes-horizontal img {
+    width: 30%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+   }
 
     html {
       scroll-behavior: smooth;
@@ -97,27 +111,6 @@
       line-height: 1.8;
       font-size: 14px;
     }
-
-    .galeria-horizontal {
-  display: flex;
-  gap: 25px;
-  padding: 50px 7%;
-  overflow-x: auto;
-  scroll-behavior: smooth;
-}
-
-.galeria-horizontal img {
-  width: 280px;
-  height: 300px;
-  object-fit: cover;
-  flex-shrink: 0;
-  cursor: pointer;
-  transition: .3s;
-}
-
-.galeria-horizontal img:hover {
-  transform: translateY(-5px);
-}
 
     .explore {
       color: white;
