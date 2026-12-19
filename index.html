@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OCEANI LAB </title>
+  <title>OCEANI LAB</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
@@ -25,6 +25,8 @@
       color: #24231f;
       font-family: 'DM Sans', sans-serif;
     }
+
+    /* ENCABEZADO */
 
     header {
       padding: 25px 7%;
@@ -54,6 +56,8 @@
     nav a:hover {
       opacity: .5;
     }
+
+    /* INICIO */
 
     .hero {
       padding: 100px 7% 80px;
@@ -110,6 +114,8 @@
     .explore:hover {
       background: #9b806c;
     }
+
+    /* GALERÍA */
 
     .gallery {
       padding: 70px 7% 100px;
@@ -196,31 +202,51 @@
       padding-top: 5px;
     }
 
+    /* COLABORACIONES */
+
     .about {
-      padding: 110px 7%;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 70px;
-      align-items: center;
+      padding: 70px 7%;
     }
 
-    .about img {
+    .about-text {
+      margin-bottom: 25px;
+    }
+
+    .imagenes-horizontal {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 30px;
       width: 100%;
-      height: 450px;
+      flex-wrap: wrap;
+    }
+
+    .imagenes-horizontal a {
+      flex: 1 1 250px;
+      max-width: 350px;
+      display: block;
+      transition: transform .3s;
+    }
+
+    .imagenes-horizontal a:hover {
+      transform: translateY(-7px);
+    }
+
+    .imagenes-horizontal img {
+      display: block;
+      width: 100%;
+      height: 280px;
       object-fit: cover;
+      border-radius: 8px;
     }
 
-    .about-text p {
-      color: #77736a;
-      font-size: 14px;
-      line-height: 2;
-      margin-top: 25px;
-      max-width: 420px;
+    /* OCULTAR TARJETAS */
+
+    .hidden {
+      display: none;
     }
 
-    .about-text h2 {
-      font-size: 55px;
-    }
+    /* PIE DE PÁGINA */
 
     footer {
       background: #292821;
@@ -237,9 +263,7 @@
       color: #c2beb2;
     }
 
-    .hidden {
-      display: none;
-    }
+    /* TABLETS Y CELULARES */
 
     @media (max-width: 750px) {
       header {
@@ -269,17 +293,29 @@
       }
 
       .about {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .about img {
-        height: 320px;
+        padding: 55px 7%;
       }
 
       footer {
         flex-direction: column;
         align-items: start;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .imagenes-horizontal {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .imagenes-horizontal a {
+        flex: none;
+        width: 100%;
+        max-width: 350px;
+      }
+
+      .imagenes-horizontal img {
+        height: 280px;
       }
     }
 
@@ -301,8 +337,11 @@
 
 <body>
 
+  <!-- ENCABEZADO -->
+
   <header>
-    <!--<div class="logo">OCEANI LAB.</div> -->
+    <!-- <div class="logo">OCEANI LAB.</div> -->
+
     <nav>
       <a href="#home">Inicio</a>
       <a href="#gallery">Galería</a>
@@ -311,47 +350,66 @@
   </header>
 
   <main>
+
+    <!-- INICIO -->
+
     <section class="hero" id="home">
-    <!--  <div class="tag">Independent creative studio · Est. 2026</div>
-      el <br> es para intro xd -->
-     <img
-     src="images/logobyn.png"
-     style="width: 100%; max-width: 1500px; height: 400px; object-fit: contain; display: block; margin: 0 auto;"
->
+
+      <a href="https://www.instagram.com/oceani_lab?evlk=OWcyODQ1cWNtejlv" target="_blank">
+        <img
+          src="images/logobyn.png"
+          style="width: 100%; max-width: 1500px; height: 400px; object-fit: contain; display: block; margin: 0 auto;"
+          alt="OCEANI LAB"
+        >
+      </a>
+
       <h1 style="margin-top: 100px;">
-        Es una forma de <em> jugar </em> <br> con el mundo.
+        Es una forma de <em>jugar</em> <br> con el mundo.
       </h1>
 
       <div class="hero-bottom">
         <p>
-          Un laboratorio de ideas para niños y jóvenes que imaginan, piensan, observan, 
-          experimentan, cuestionan, transforman e innovan.
+          Un laboratorio de ideas para niños y jóvenes que imaginan, piensan,
+          observan, experimentan, cuestionan, transforman e innovan.
         </p>
+      </div>
 
-       <!--<a href="#gallery" class="explore">EXPLORAR GALERÍA ↗</a>
-      </div>--> 
     </section>
 
+    <!-- GALERÍA -->
+
     <section class="gallery" id="gallery">
+
       <div class="section-heading">
         <div>
-          <!--<div class="tag">Curated collection / 01</div> 
+          <!-- <div class="tag">Curated collection / 01</div>
           <h2>Selected works.</h2> -->
         </div>
       </div>
 
       <div class="filters">
-        <button class="filter" data-filter="painting">Proyectos</button>
-        <button class="filter" data-filter="photo">Expariencias</button>
-        <button class="filter" data-filter="design">Tienda</button>
+
+        <button class="filter" data-filter="painting">
+          Proyectos
+        </button>
+
+        <button class="filter" data-filter="photo">
+          Experiencias
+        </button>
+
+        <button class="filter" data-filter="design">
+          Tienda
+        </button>
+
       </div>
 
       <div class="art-grid">
 
         <article class="art-card" data-category="painting">
-        <a href="obra1.html">
+          <a href="obra1.html">
             <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=700" alt="Arte abstracto">
-            </a>  
+          </a>
+
           <div class="art-info">
             <h3>Color studies</h3>
             <span>PAINTING</span>
@@ -359,9 +417,8 @@
         </article>
 
         <article class="art-card" data-category="photo">
-        <a href="h.html">
           <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Paisaje artístico">
-          </a>
+
           <div class="art-info">
             <h3>Quiet moments</h3>
             <span>PHOTOGRAPHY</span>
@@ -370,6 +427,7 @@
 
         <article class="art-card" data-category="design">
           <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=700" alt="Composición abstracta">
+
           <div class="art-info">
             <h3>Organic forms</h3>
             <span>DESIGN</span>
@@ -378,6 +436,7 @@
 
         <article class="art-card" data-category="photo">
           <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700" alt="Interior artístico">
+
           <div class="art-info">
             <h3>Spaces</h3>
             <span>PHOTOGRAPHY</span>
@@ -386,6 +445,7 @@
 
         <article class="art-card" data-category="painting">
           <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700" alt="Pintura">
+
           <div class="art-info">
             <h3>Expressions</h3>
             <span>PAINTING</span>
@@ -394,6 +454,7 @@
 
         <article class="art-card" data-category="design">
           <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=700" alt="Arte digital">
+
           <div class="art-info">
             <h3>New perspectives</h3>
             <span>DESIGN</span>
@@ -403,22 +464,38 @@
       </div>
     </section>
 
+    <!-- COLABORACIONES -->
+
     <section class="about" id="about">
-     <!-- <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900" alt="Estudio creativo"> -->
-     <a href="https://www.instagram.com/almirataller?fqnt=MThqMWVtdjV4c2cyMw==" target="_blank">
-    <img src="images/logobyn.png" alt="Instagram" >
-</a> 
+
       <div class="about-text">
-        <div class="tag">Colaboraciones</div> 
-       
+        <div class="tag">Colaboraciones</div>
       </div>
+
+      <div class="imagenes-horizontal">
+
+        <a href="https://www.instagram.com/almirataller?fqnt=MThqMWVtdjV4c2cyMw==" target="_blank">
+          <img src="images/almira.png" alt="Almira Taller">
+        </a>
+
+        <a href="https://www.instagram.com/dos.barbones?cnvx=OG1iZTNtajRqczZv" target="_blank">
+          <img src="images/dos.barbones.png" alt="Dos Barbones">
+        </a>
+
+      </div>
+
     </section>
+
   </main>
+
+  <!-- PIE DE PÁGINA -->
 
   <footer>
     <div class="logo">OCEANI LAB</div>
     <p>Made with creativity · 2026</p>
   </footer>
+
+  <!-- FILTROS DE GALERÍA -->
 
   <script>
     const filters = document.querySelectorAll('.filter');
@@ -426,6 +503,7 @@
 
     filters.forEach(button => {
       button.addEventListener('click', () => {
+
         filters.forEach(item => item.classList.remove('active'));
         button.classList.add('active');
 
@@ -438,6 +516,7 @@
             card.classList.add('hidden');
           }
         });
+
       });
     });
   </script>
