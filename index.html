@@ -98,6 +98,27 @@
       font-size: 14px;
     }
 
+    .galeria-horizontal {
+  display: flex;
+  gap: 25px;
+  padding: 50px 7%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.galeria-horizontal img {
+  width: 280px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.galeria-horizontal img:hover {
+  transform: translateY(-5px);
+}
+
     .explore {
       color: white;
       background: #292821;
@@ -402,20 +423,24 @@
     </section>
 
     <section class="about" id="about">
-      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900" alt="Estudio creativo">
+  <a href="https://www.instagram.com/almirataller?fqnt=MThqMWVtdjV4c2cyMw==" target="_blank">
+    <img src="images/almira.png" alt="Instagram">
+  </a>
 
-      <div class="about-text">
-        <div class="tag">A little about us</div>
-        <h2>Creativity has no limits.</h2>
-        <p>
-          OCEANI LAB es un laboratorio creativo dedicado
-          a descubrir nuevas formas de expresión.
-          Creemos que cada idea tiene una historia y cada
-          obra puede despertar una emoción.
-        </p>
-      </div>
-    </section>
-  </main>
+  <div class="about-text">
+    <div class="tag">Colaboraciones</div>
+  </div>
+</section>
+
+<!-- GALERÍA HORIZONTAL -->
+<section class="galeria-horizontal">
+
+  <img src="images/img1.png" alt="Imagen 1">
+  <img src="images/img2.png" alt="Imagen 2">
+
+</section>
+
+</main>
 
   <footer>
     <div class="logo">OCEANI LAB</div>
