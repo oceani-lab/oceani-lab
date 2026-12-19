@@ -213,33 +213,32 @@
     }
 
     .imagenes-horizontal {
-      display: flex;
-      justify-content: center;
-      align-items: stretch;
-      gap: 30px;
-      width: 100%;
-      flex-wrap: wrap;
-    }
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    flex-wrap: wrap;
+}
 
-    .imagenes-horizontal a {
-      flex: 1 1 250px;
-      max-width: 350px;
-      display: block;
-      transition: transform .3s;
-    }
+.imagenes-horizontal a {
+    flex: 0 1 220px;
+    max-width: 200px; 
+    display: block;
+    transition: transform .3s;
+}
 
-    .imagenes-horizontal a:hover {
-      transform: translateY(-7px);
-    }
+.imagenes-horizontal a:hover {
+    transform: translateY(-7px);
+}
 
-    .imagenes-horizontal img {
-      display: block;
-      width: 100%;
-      height: 280px;
-      object-fit: cover;
-      border-radius: 8px;
-    }
-
+.imagenes-horizontal img {
+    display: block;
+    width: 100%;
+    height: 1500px;
+    object-fit: contain;
+    border-radius: 8px;
+}
     /* OCULTAR TARJETAS */
 
     .hidden {
