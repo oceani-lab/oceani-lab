@@ -195,6 +195,32 @@
       padding-top: 5px;
     }
 
+     .imagenes-horizontal {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      padding: 40px 7%;
+      flex-wrap: wrap;
+    }
+
+    .imagenes-horizontal a {
+      width: 30%;
+      display: block;
+      transition: .3s;
+    }
+
+    .imagenes-horizontal a:hover {
+      transform: translateY(-5px);
+    }
+
+    .imagenes-horizontal img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+
     .about {
       padding: 110px 7%;
       display: grid;
@@ -313,10 +339,13 @@
     <section class="hero" id="home">
     <!--  <div class="tag">Independent creative studio · Est. 2026</div>
       el <br> es para intro xd -->
-     <img
-     src="images/logobyn.png"
-     style="width: 100%; max-width: 1500px; height: 400px; object-fit: contain; display: block; margin: 0 auto;"
->
+     <a href="https://www.instagram.com/oceani_lab?evlk=OWcyODQ1cWNtejlv" target="_blank">
+    <img
+        src="images/logobyn.png"
+        style="width: 100%; max-width: 1500px; height: 400px; object-fit: contain; display: block; margin: 0 auto;"
+        alt="OCEANI LAB"
+    >
+</a>
       <h1 style="margin-top: 100px;">
         Es una forma de <em> jugar </em> <br> con el mundo.
       </h1>
@@ -401,14 +430,24 @@
     </section>
 
     <section class="about" id="about">
-     <!-- <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900" alt="Estudio creativo"> -->
-     <a href="https://www.instagram.com/almirataller?fqnt=MThqMWVtdjV4c2cyMw==" target="_blank">
-    <img src="images/almira.png" alt="Instagram" >
-</a> 
+
       <div class="about-text">
         <div class="tag">Colaboraciones</div> 
        
       </div>
+
+      <div class="imagenes-horizontal">
+
+    <a href="https://www.instagram.com/dos.barbones?cnvx=OG1iZTNtajRqczZv" target="_blank">
+        <img src="images/dos.barbones.png" alt="Almira">
+    </a>
+
+    <a href="obra1.html">
+        <img src="images/obra1.png" alt="Obra 1">
+    </a>
+
+</div>
+
     </section>
   </main>
 
