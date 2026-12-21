@@ -201,8 +201,8 @@
       font-size: 11px;
       padding-top: 5px;
     }
-
-    /* COLABORACIONES */
+/*
+    COLABORACIONES
 
     .about {
       padding: 70px 7%;
@@ -219,11 +219,13 @@
     gap: 30px;
     width: 100%;
     flex-wrap: wrap;
+
 }
+
 
 .imagenes-horizontal a {
     flex: 0 1 220px;
-    max-width: 190px;  /* CAMBIA ANCHO */
+    max-width: 190px;  
     display: block;
     transition: transform .3s;
 }
@@ -235,10 +237,11 @@
 .imagenes-horizontal img {
     display: block;
     width: 100%;
-    height: 150px; /* CAMBIA ALTURA */
+    height: 150px; 
     object-fit: contain;
     border-radius: 8px;
 }
+*/
     /* OCULTAR TARJETAS */
 
     .hidden {
@@ -294,6 +297,26 @@
   width: 65px;
   height: 65px;
   object-fit: contain;
+}
+
+.instagram-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.colaborar {
+  color: #f7f5ef;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 3px;
+}
+
+.contactanos {
+  color: #f7f5ef;
+  font-size: 10px;
+  letter-spacing: 2px;
 }
 
 
@@ -392,13 +415,21 @@
     <!-- <div class="logo">OCEANI LAB.</div> -->
 
     <nav>
-      <a href="#home">Inicio</a>
-      <a href="#gallery">Carrito</a>
-    <img
+      <img
           src="images/estrellane.png"
-          style="width: 100%; max-width: 50px; height: 10px; object-fit: contain; display: block; margin: 0 auto;"
+          style="width: 100%; max-width: 50px; height: 30px; object-fit: contain; display: block; margin: 0 auto;"
           alt="OCEANI LAB"
         >
+      <a href="#home">Inicio</a>
+      <a href="#gallery">Carrito</a>
+      <a href="https://www.instagram.com/oceani_lab?evlk=OWcyODQ1cWNtejlv" target="_blank">
+       <img
+          src="images/intalogoneg.png"
+          style="width: 100%; max-width: 50px; height: 30px; object-fit: contain; display: block; margin: 0 auto;"
+          alt="OCEANI LAB"
+        > 
+      </a>
+    
     </nav>
   </header>
 
@@ -550,6 +581,8 @@
     >
 
     <div class="instagram-container">
+
+  <span class="colaborar">¿QUIERES COLABORAR?</span>
 
   <a href="https://www.instagram.com/oceani_lab?evlk=OWcyODQ1cWNtejlv" target="_blank">
     <img
