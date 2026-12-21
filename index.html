@@ -397,12 +397,25 @@
       }
 
       nav {
-        gap: 13px;
-      }
+  display: flex;
+  align-items: center; /* Alinea todo verticalmente */
+  gap: 25px;
+}
 
-      nav a {
-        font-size: 11px;
-      }
+nav a {
+  text-decoration: none;
+  color: #24231f;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+}
+
+nav img {
+  width: 35px;
+  height: 30px;
+  object-fit: contain;
+  display: block;
+}
     }
   </style>
 </head>
@@ -415,22 +428,22 @@
     <!-- <div class="logo">OCEANI LAB.</div> -->
 
     <nav>
-      <img
-          src="images/estrellane.png"
-          style="width: 100%; max-width: 50px; height: 20px; object-fit: contain; display: block; margin: 0 auto;"
-          alt="OCEANI LAB"
-        >
-      <a href="#home">Inicio</a>
-      <a href="#gallery">Carrito</a>
-      <a href="https://www.instagram.com/oceani_lab?evlk=OWcyODQ1cWNtejlv" target="_blank">
-       <img
-          src="images/intalogoneg.png"
-          style="width: 100%; max-width: 50px; height: 50px; object-fit: contain; display: block; margin: 0 auto;"
-          alt="OCEANI LAB"
-        > 
-      </a>
-    
-    </nav>
+  <img
+    src="images/estrellane.png"
+    alt="OCEANI LAB"
+  >
+
+  <a href="#home">Inicio</a>
+
+  <a href="#gallery">Carrito</a>
+
+  <a href="https://www.instagram.com/oceani_lab?evlk=OWcyODQ1cWNtejlv" target="_blank">
+    <img
+      src="images/intalogoneg.png"
+      alt="Instagram"
+    >
+  </a>
+</nav>
   </header>
 
   <main>
